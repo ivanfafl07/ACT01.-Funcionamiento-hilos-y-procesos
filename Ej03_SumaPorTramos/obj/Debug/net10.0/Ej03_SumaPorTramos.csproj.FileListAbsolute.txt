@@ -1,0 +1,14 @@
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej03_SumaPorTramos\bin\Debug\net10.0\Ej03_SumaPorTramos.exe
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej03_SumaPorTramos\bin\Debug\net10.0\Ej03_SumaPorTramos.deps.json
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej03_SumaPorTramos\bin\Debug\net10.0\Ej03_SumaPorTramos.runtimeconfig.json
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej03_SumaPorTramos\bin\Debug\net10.0\Ej03_SumaPorTramos.dll
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej03_SumaPorTramos\bin\Debug\net10.0\Ej03_SumaPorTramos.pdb
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej03_SumaPorTramos\obj\Debug\net10.0\Ej03_SumaPorTramos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej03_SumaPorTramos\obj\Debug\net10.0\Ej03_SumaPorTramos.AssemblyInfoInputs.cache
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej03_SumaPorTramos\obj\Debug\net10.0\Ej03_SumaPorTramos.AssemblyInfo.cs
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej03_SumaPorTramos\obj\Debug\net10.0\Ej03_SumaPorTramos.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej03_SumaPorTramos\obj\Debug\net10.0\Ej03_SumaPorTramos.dll
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej03_SumaPorTramos\obj\Debug\net10.0\refint\Ej03_SumaPorTramos.dll
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej03_SumaPorTramos\obj\Debug\net10.0\Ej03_SumaPorTramos.pdb
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej03_SumaPorTramos\obj\Debug\net10.0\Ej03_SumaPorTramos.genruntimeconfig.cache
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej03_SumaPorTramos\obj\Debug\net10.0\ref\Ej03_SumaPorTramos.dll
