@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Ej02_ParesImpares/1.0.0": {
+        "runtime": {
+          "Ej02_ParesImpares.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Ej02_ParesImpares/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,14 @@
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej02_ParesImpares\bin\Debug\net10.0\Ej02_ParesImpares.exe
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej02_ParesImpares\bin\Debug\net10.0\Ej02_ParesImpares.deps.json
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej02_ParesImpares\bin\Debug\net10.0\Ej02_ParesImpares.runtimeconfig.json
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej02_ParesImpares\bin\Debug\net10.0\Ej02_ParesImpares.dll
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej02_ParesImpares\bin\Debug\net10.0\Ej02_ParesImpares.pdb
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej02_ParesImpares\obj\Debug\net10.0\Ej02_ParesImpares.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej02_ParesImpares\obj\Debug\net10.0\Ej02_ParesImpares.AssemblyInfoInputs.cache
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej02_ParesImpares\obj\Debug\net10.0\Ej02_ParesImpares.AssemblyInfo.cs
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej02_ParesImpares\obj\Debug\net10.0\Ej02_ParesImpares.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej02_ParesImpares\obj\Debug\net10.0\Ej02_ParesImpares.dll
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej02_ParesImpares\obj\Debug\net10.0\refint\Ej02_ParesImpares.dll
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej02_ParesImpares\obj\Debug\net10.0\Ej02_ParesImpares.pdb
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej02_ParesImpares\obj\Debug\net10.0\Ej02_ParesImpares.genruntimeconfig.cache
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej02_ParesImpares\obj\Debug\net10.0\ref\Ej02_ParesImpares.dll
