@@ -1,0 +1,14 @@
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej04_EstadosHilo\bin\Debug\net10.0\Ej04_EstadosHilo.exe
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej04_EstadosHilo\bin\Debug\net10.0\Ej04_EstadosHilo.deps.json
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej04_EstadosHilo\bin\Debug\net10.0\Ej04_EstadosHilo.runtimeconfig.json
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej04_EstadosHilo\bin\Debug\net10.0\Ej04_EstadosHilo.dll
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej04_EstadosHilo\bin\Debug\net10.0\Ej04_EstadosHilo.pdb
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej04_EstadosHilo\obj\Debug\net10.0\Ej04_EstadosHilo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej04_EstadosHilo\obj\Debug\net10.0\Ej04_EstadosHilo.AssemblyInfoInputs.cache
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej04_EstadosHilo\obj\Debug\net10.0\Ej04_EstadosHilo.AssemblyInfo.cs
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej04_EstadosHilo\obj\Debug\net10.0\Ej04_EstadosHilo.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej04_EstadosHilo\obj\Debug\net10.0\Ej04_EstadosHilo.dll
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej04_EstadosHilo\obj\Debug\net10.0\refint\Ej04_EstadosHilo.dll
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej04_EstadosHilo\obj\Debug\net10.0\Ej04_EstadosHilo.pdb
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej04_EstadosHilo\obj\Debug\net10.0\Ej04_EstadosHilo.genruntimeconfig.cache
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej04_EstadosHilo\obj\Debug\net10.0\ref\Ej04_EstadosHilo.dll
