@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Ej09_ProyectoBanco/1.0.0": {
+        "runtime": {
+          "Ej09_ProyectoBanco.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Ej09_ProyectoBanco/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
