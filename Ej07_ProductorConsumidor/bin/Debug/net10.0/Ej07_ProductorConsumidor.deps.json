@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Ej07_ProductorConsumidor/1.0.0": {
+        "runtime": {
+          "Ej07_ProductorConsumidor.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Ej07_ProductorConsumidor/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
