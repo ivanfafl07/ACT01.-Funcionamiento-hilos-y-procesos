@@ -1,0 +1,14 @@
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej07_ProductorConsumidor\bin\Debug\net10.0\Ej07_ProductorConsumidor.exe
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej07_ProductorConsumidor\bin\Debug\net10.0\Ej07_ProductorConsumidor.deps.json
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej07_ProductorConsumidor\bin\Debug\net10.0\Ej07_ProductorConsumidor.runtimeconfig.json
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej07_ProductorConsumidor\bin\Debug\net10.0\Ej07_ProductorConsumidor.dll
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej07_ProductorConsumidor\bin\Debug\net10.0\Ej07_ProductorConsumidor.pdb
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej07_ProductorConsumidor\obj\Debug\net10.0\Ej07_ProductorConsumidor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej07_ProductorConsumidor\obj\Debug\net10.0\Ej07_ProductorConsumidor.AssemblyInfoInputs.cache
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej07_ProductorConsumidor\obj\Debug\net10.0\Ej07_ProductorConsumidor.AssemblyInfo.cs
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej07_ProductorConsumidor\obj\Debug\net10.0\Ej07_ProductorConsumidor.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej07_ProductorConsumidor\obj\Debug\net10.0\Ej07_ProductorConsumidor.dll
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej07_ProductorConsumidor\obj\Debug\net10.0\refint\Ej07_ProductorConsumidor.dll
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej07_ProductorConsumidor\obj\Debug\net10.0\Ej07_ProductorConsumidor.pdb
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej07_ProductorConsumidor\obj\Debug\net10.0\Ej07_ProductorConsumidor.genruntimeconfig.cache
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej07_ProductorConsumidor\obj\Debug\net10.0\ref\Ej07_ProductorConsumidor.dll
