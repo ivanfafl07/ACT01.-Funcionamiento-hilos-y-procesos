@@ -1,0 +1,14 @@
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej06_CuentaBancaria\bin\Debug\net10.0\Ej06_CuentaBancaria.exe
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej06_CuentaBancaria\bin\Debug\net10.0\Ej06_CuentaBancaria.deps.json
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej06_CuentaBancaria\bin\Debug\net10.0\Ej06_CuentaBancaria.runtimeconfig.json
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej06_CuentaBancaria\bin\Debug\net10.0\Ej06_CuentaBancaria.dll
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej06_CuentaBancaria\bin\Debug\net10.0\Ej06_CuentaBancaria.pdb
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej06_CuentaBancaria\obj\Debug\net10.0\Ej06_CuentaBancaria.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej06_CuentaBancaria\obj\Debug\net10.0\Ej06_CuentaBancaria.AssemblyInfoInputs.cache
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej06_CuentaBancaria\obj\Debug\net10.0\Ej06_CuentaBancaria.AssemblyInfo.cs
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej06_CuentaBancaria\obj\Debug\net10.0\Ej06_CuentaBancaria.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej06_CuentaBancaria\obj\Debug\net10.0\Ej06_CuentaBancaria.dll
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej06_CuentaBancaria\obj\Debug\net10.0\refint\Ej06_CuentaBancaria.dll
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej06_CuentaBancaria\obj\Debug\net10.0\Ej06_CuentaBancaria.pdb
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej06_CuentaBancaria\obj\Debug\net10.0\Ej06_CuentaBancaria.genruntimeconfig.cache
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej06_CuentaBancaria\obj\Debug\net10.0\ref\Ej06_CuentaBancaria.dll
