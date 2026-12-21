@@ -1,0 +1,14 @@
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej01_StartRun\bin\Debug\net10.0\Ej01_StartRun.exe
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej01_StartRun\bin\Debug\net10.0\Ej01_StartRun.deps.json
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej01_StartRun\bin\Debug\net10.0\Ej01_StartRun.runtimeconfig.json
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej01_StartRun\bin\Debug\net10.0\Ej01_StartRun.dll
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej01_StartRun\bin\Debug\net10.0\Ej01_StartRun.pdb
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej01_StartRun\obj\Debug\net10.0\Ej01_StartRun.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej01_StartRun\obj\Debug\net10.0\Ej01_StartRun.AssemblyInfoInputs.cache
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej01_StartRun\obj\Debug\net10.0\Ej01_StartRun.AssemblyInfo.cs
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej01_StartRun\obj\Debug\net10.0\Ej01_StartRun.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej01_StartRun\obj\Debug\net10.0\Ej01_StartRun.dll
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej01_StartRun\obj\Debug\net10.0\refint\Ej01_StartRun.dll
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej01_StartRun\obj\Debug\net10.0\Ej01_StartRun.pdb
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej01_StartRun\obj\Debug\net10.0\Ej01_StartRun.genruntimeconfig.cache
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej01_StartRun\obj\Debug\net10.0\ref\Ej01_StartRun.dll
