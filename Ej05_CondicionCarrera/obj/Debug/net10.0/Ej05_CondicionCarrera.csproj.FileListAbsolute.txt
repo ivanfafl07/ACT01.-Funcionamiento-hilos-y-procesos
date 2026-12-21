@@ -1,0 +1,14 @@
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej05_CondicionCarrera\bin\Debug\net10.0\Ej05_CondicionCarrera.exe
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej05_CondicionCarrera\bin\Debug\net10.0\Ej05_CondicionCarrera.deps.json
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej05_CondicionCarrera\bin\Debug\net10.0\Ej05_CondicionCarrera.runtimeconfig.json
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej05_CondicionCarrera\bin\Debug\net10.0\Ej05_CondicionCarrera.dll
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej05_CondicionCarrera\bin\Debug\net10.0\Ej05_CondicionCarrera.pdb
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej05_CondicionCarrera\obj\Debug\net10.0\Ej05_CondicionCarrera.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej05_CondicionCarrera\obj\Debug\net10.0\Ej05_CondicionCarrera.AssemblyInfoInputs.cache
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej05_CondicionCarrera\obj\Debug\net10.0\Ej05_CondicionCarrera.AssemblyInfo.cs
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej05_CondicionCarrera\obj\Debug\net10.0\Ej05_CondicionCarrera.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej05_CondicionCarrera\obj\Debug\net10.0\Ej05_CondicionCarrera.dll
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej05_CondicionCarrera\obj\Debug\net10.0\refint\Ej05_CondicionCarrera.dll
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej05_CondicionCarrera\obj\Debug\net10.0\Ej05_CondicionCarrera.pdb
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej05_CondicionCarrera\obj\Debug\net10.0\Ej05_CondicionCarrera.genruntimeconfig.cache
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej05_CondicionCarrera\obj\Debug\net10.0\ref\Ej05_CondicionCarrera.dll
