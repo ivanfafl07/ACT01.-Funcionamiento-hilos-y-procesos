@@ -1,0 +1,14 @@
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej09_ProyectoBanco\bin\Debug\net10.0\Ej09_ProyectoBanco.exe
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej09_ProyectoBanco\bin\Debug\net10.0\Ej09_ProyectoBanco.deps.json
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej09_ProyectoBanco\bin\Debug\net10.0\Ej09_ProyectoBanco.runtimeconfig.json
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej09_ProyectoBanco\bin\Debug\net10.0\Ej09_ProyectoBanco.dll
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej09_ProyectoBanco\bin\Debug\net10.0\Ej09_ProyectoBanco.pdb
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej09_ProyectoBanco\obj\Debug\net10.0\Ej09_ProyectoBanco.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej09_ProyectoBanco\obj\Debug\net10.0\Ej09_ProyectoBanco.AssemblyInfoInputs.cache
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej09_ProyectoBanco\obj\Debug\net10.0\Ej09_ProyectoBanco.AssemblyInfo.cs
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej09_ProyectoBanco\obj\Debug\net10.0\Ej09_ProyectoBanco.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej09_ProyectoBanco\obj\Debug\net10.0\Ej09_ProyectoBanco.dll
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej09_ProyectoBanco\obj\Debug\net10.0\refint\Ej09_ProyectoBanco.dll
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej09_ProyectoBanco\obj\Debug\net10.0\Ej09_ProyectoBanco.pdb
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej09_ProyectoBanco\obj\Debug\net10.0\Ej09_ProyectoBanco.genruntimeconfig.cache
+C:\Users\Usuario\OneDrive\Escritorio\ACT01. Funcionamiento hilos y procesos\Ej09_ProyectoBanco\obj\Debug\net10.0\ref\Ej09_ProyectoBanco.dll
